@@ -21,15 +21,16 @@ NDS는 66MHz짜리 ARM926E-S CPU와 33MHz ARM7TDMI 보조 CPU가 있다. 버스 
   * 이 경우 BG0~BG2를 2D 화면으로 쓰며, BG3은 3D 렌더링 엔진 전용 화면이 된다.
   * 이럴 경우 메모리 주소의 경우 `0x06000000`이 메인 엔진 2D 화면의 시작 주소이고, `0x06200000`이 서브 엔진 2D 화면의 시작 주소, `0x06800000`이 3D Texture 위치가 된다. 물론 엔진이 돌아가는 중이기 때문에 CPU가 동시에 직접 액세스할 수 없으므로, DMA copy로 복사한다.
 * 최종 결정된 VRAM 레이아웃
-> A: LCD: 0x06800000 - 0x0681FFFF (128KB) - texture
-> B: LCD: 0x06820000 - 0x0683FFFF (128KB) - texture
-> C: LCD: 0x06840000 - 0x0685FFFF (128KB) - texture
-> D: LCD: 0x06860000 - 0x0687FFFF (128KB) - texture
-> E: ARM9 0x06000000 - 0x0600FFFF ( 64KB) - main screen BG (bitmap and tiles)
-> F: LCD: 0x06890000 - 0x06893FFF ( 16KB) - texture palette
-> G: LCD: 0x06894000 - 0x06897FFF ( 16KB) - texture palette
-> H: ARM9 0x06200000 - 0x06207FFF ( 32KB) - sub screen BG (bitmap and tiles)
-> I: ARM9 0x068A0000 - 0x068A3FFF ( 16KB) - buffer for LCD
+
+> A: LCD: 0x06800000 - 0x0681FFFF (128KB) - texture <br>
+> B: LCD: 0x06820000 - 0x0683FFFF (128KB) - texture <br>
+> C: LCD: 0x06840000 - 0x0685FFFF (128KB) - texture <br>
+> D: LCD: 0x06860000 - 0x0687FFFF (128KB) - texture <br>
+> E: ARM9 0x06000000 - 0x0600FFFF ( 64KB) - main screen BG (bitmap and tiles) <br>
+> F: LCD: 0x06890000 - 0x06893FFF ( 16KB) - texture palette <br>
+> G: LCD: 0x06894000 - 0x06897FFF ( 16KB) - texture palette <br>
+> H: ARM9 0x06200000 - 0x06207FFF ( 32KB) - sub screen BG (bitmap and tiles) <br>
+> I: ARM9 0x068A0000 - 0x068A3FFF ( 16KB) - buffer for LCD <br>
 
 
 추가 바람
