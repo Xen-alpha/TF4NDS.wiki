@@ -30,3 +30,20 @@ struct lump_t {
 #define   LUMP_SURFEDGES   	13
 #define   LUMP_MODELS      	14
 ```
+ChatGPT는 이렇게 해설한다.
+```text
+0 | Entities | 텍스트 기반 엔티티 정의 (플레이어 위치, 라이트 등)
+-- | -- | --
+1 | Planes | 평면 정보 (분할 기준)
+2 | Vertices | 3D 정점 정보 (float[3])
+3 | Nodes | BSP 트리 내부 노드
+4 | Texture Info | 텍스처 정렬, 스케일, 이름 등
+5 | Faces | 폴리곤 면 정보
+6 | Lightmaps | 조명 정보
+7 | Clipnodes | 충돌 감지를 위한 노드
+8 | Leafs | BSP 리프 노드 (공간 분할의 최종 결과)
+9 | Marksurfaces | 리프가 참조하는 Face 인덱스들
+10 | Edges | 면을 구성하는 간선 정보
+11 | Surfedges | Face가 참조하는 Edge 인덱스들
+12 | Models | BSP 서브모델들 (맵 전체 또는 움직이는 오브젝트)
+```
