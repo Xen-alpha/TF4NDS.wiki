@@ -47,3 +47,5 @@ maxmod로 ARM7에 일임하고, AUDIO 변환이 필요하다.
 * 기본적으로 OpenGL 1.x을 간략화한 느낌의 API가 libnds 프로젝트에 있다. 이것을 이용한다.
 * 위에 있는 프레임 당 삼각형 렌더링 갯수 제한(2048개)을 명심한다. 
 * NDS는 하드웨어적으로 Directional Light만 지원한다. Point Light라면 소프트웨어적으로 구현해야 할 것이다.
+* grit 세팅은 기본적으로 `-gb -gB8 -p`를 하고, `gfx/palatte.lmp`를 팔레트로 한다. 
+  * 플레이어 텍스처 한정으로 `-gx -gb -gB16 -gT!`을 넣는다. 왜냐하면 팔레트를 쓰지 않고 RGBA5551을 사용하기 때문이다.
